@@ -1,5 +1,5 @@
 # cv-formatting-automation
-![n8n workflow canvas](screenshots/CV Generation image.png)
+
 
 Demo n8n workflow that turns unformatted CVs into consistently formatted documents using Claude and document generation tool. Cut formatting from 30 to 5 minutes.
 # CV Formatting Automation (n8n + Claude + Document generation tool)
