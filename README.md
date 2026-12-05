@@ -10,29 +10,29 @@ A demo of a workflow that turns unformatted CVs into consistently formatted docu
 Recruitment teams spend a large share of their day reformatting CVs into a standard template: copying details across, fixing layouts and checking nothing was missed. It's slow and repetitive and it gets inconsistent when several teams or regions do it differently.
 
 ## How it works
-1. **Input:** a CV is received (PASTE: email attachment / upload / form).
+1. **Input:** a CV is received (PASTE: email attachment / upload / form/ CRM).
 2. **Extraction:** Claude reads the CV and pulls out the key details into structured data.
 3. **Mapping:** a Code node arranges that data into the fields the template expects.
-4. **Document generation:** Carbone fills the template and produces the final formatted CV.
-5. **Output:** the finished document is (PASTE: emailed / saved to folder / returned).
+4. **Document generation:** document generation tool fills the template and produces the final formatted CV.
+5. **Output:** the finished document is (PASTE: emailed / saved to folder / returned/ stored on cloud storage/ CRM).
 
 ## Tools
 n8n · Claude (Anthropic) · Carbone · JavaScript (Code node)
 
 ## What's in this repo
 - `workflow.json`: the sanitised n8n workflow
-- `sample-input/`: fictional CVs
+- `sample-input/`: fictional candidate information 
 - `sample-output/`: example formatted results
 - `screenshots/`: the workflow canvas
 
 ## Setup
 1. Import `workflow.json` into n8n.
 2. Add your own Anthropic and Carbone credentials.
-3. Upload your own Carbone template and update the template ID.
+3. Upload your own template and update the template ID as well as code node.
 4. Run the workflow with a sample CV.
 
 ## Result in production
 Formatting time: **~30 min → under 5 min (80%+ reduction)**, across multiple divisions.
 
 ## Want something similar?
-I build workflows like this for SMEs. [Message me on LinkedIn](PASTE-LINKEDIN-URL)
+I build workflows like this for SMEs. [Message me on LinkedIn](www.linkedin.com/in/antwiaa-bridgett-owadee-45b5b1253)
