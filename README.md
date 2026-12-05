@@ -35,4 +35,4 @@ n8n · Claude (Anthropic) · Carbone · JavaScript (Code node)
 Formatting time: **~30 min → under 5 min (80%+ reduction)**, across multiple divisions.
 
 ## Want something similar?
-I build workflows like this for SMEs. [Message me on LinkedIn](www.linkedin.com/in/antwiaa-bridgett-owadee-45b5b1253)
+I build workflows like this for SMEs. [Message me on LinkedIn](https://www.linkedin.com/in/antwiaa-bridgett-owadee-45b5b1253).
